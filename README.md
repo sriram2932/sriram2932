@@ -26,7 +26,7 @@ Tools from my quantity surveying work, the part of construction where a wrong nu
 ### Machine learning and Tamil AI
 
 - [tamil-text-classifier](https://github.com/sriram2932/tamil-text-classifier): classifies Tamil sentences by topic, comparing a TF-IDF logistic regression baseline against a small PyTorch neural net, with honest results on 150 sentences I wrote myself
-  - [concrete-strength-predictor](https://github.com/sriram2932/concrete-strength-predictor): predicts concrete compressive strength from mix proportions on the UCI dataset of 1030 lab mixes, comparing ridge, random forest, gradient boosting and a small PyTorch net, with gradient boosting winning at MAE 2.97 MPa on the test set
+- [concrete-strength-predictor](https://github.com/sriram2932/concrete-strength-predictor): predicts concrete compressive strength from mix proportions on the UCI dataset of 1030 lab mixes, comparing ridge, random forest, gradient boosting and a small PyTorch net, with gradient boosting winning at MAE 2.97 MPa on the test set
 
 ## Background
 
