@@ -29,6 +29,16 @@ Tools from my quantity surveying work, the part of construction where a wrong nu
 - [concrete-strength-predictor](https://github.com/sriram2932/concrete-strength-predictor): predicts concrete compressive strength from mix proportions on the UCI dataset of 1030 lab mixes, comparing ridge, random forest, gradient boosting and a small PyTorch net, with gradient boosting winning at MAE 2.97 MPa on the test set
 - [model-serving-api](https://github.com/sriram2932/model-serving-api): serves the BOQ rate predictor over HTTP with FastAPI, with versioned models, strict input validation and a prediction log, so another tool can call the model instead of the command line
 
+### LLM engineering
+
+These five run without a paid API key, using a local stub for the demo and tests, with a real model as an optional setting. Each README says plainly what the stub can and cannot do.
+
+- [hybrid-rag-reranker](https://github.com/sriram2932/hybrid-rag-reranker): hybrid RAG over 9 sample construction docs, BM25 plus TF-IDF vector search, reciprocal rank fusion, reranking, answers with citations
+- [llm-gateway](https://github.com/sriram2932/llm-gateway): one API in front of your models, routes easy vs hard prompts, caches repeats, falls back on failure, tracks cost per request
+- [agent-with-guardrails](https://github.com/sriram2932/agent-with-guardrails): an agent with read-only SQL, doc search and a calculator, every call validated first, destructive actions blocked and logged
+- [text-to-sql-analyst](https://github.com/sriram2932/text-to-sql-analyst): ask in plain English about a sample BOQ database, it writes the SQL, retries on error, and returns the answer plus the query used
+- [llm-eval-harness](https://github.com/sriram2932/llm-eval-harness): test your AI like code, 40 test questions, LLM-as-judge scoring, rerun and compare after every prompt change
+
 ## Background
 
 - **Work:** 2 years in construction quantity surveying: cost estimation, bills of quantities, tender documents, contracts
