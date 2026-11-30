@@ -39,6 +39,10 @@ These five run without a paid API key, using a local stub for the demo and tests
 - [text-to-sql-analyst](https://github.com/sriram2932/text-to-sql-analyst): ask in plain English about a sample BOQ database, it writes the SQL, retries on error, and returns the answer plus the query used
 - [llm-eval-harness](https://github.com/sriram2932/llm-eval-harness): test your AI like code, 40 test questions, LLM-as-judge scoring, rerun and compare after every prompt change
 
+### Sustainability
+
+- [low-carbon-housing-coster](https://github.com/sriram2932/low-carbon-housing-coster): prices a small house two ways at once, cost in SGD and embodied carbon in kgCO2e, compares designs, and recommends the lowest carbon design under a budget. The low-carbon hybrid costs SGD 854 more than the conventional house and saves 13,620 kgCO2e.
+
 ## Background
 
 - **Work:** 2 years in construction quantity surveying: cost estimation, bills of quantities, tender documents, contracts
