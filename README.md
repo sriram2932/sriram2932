@@ -17,6 +17,7 @@ Tools from my quantity surveying work, the part of construction where a wrong nu
 - [boq-rate-predictor](https://github.com/sriram2932/boq-rate-predictor): predicts BOQ item rates from past priced items, using a small machine learning model I wrote from scratch in plain Python
 - [boq-rate-predictor-v2](https://github.com/sriram2932/boq-rate-predictor-v2): the same idea rebuilt with scikit-learn and PyTorch, comparing ridge, random forest and a neural net with proper train, validation and test splits, and reporting the results honestly
 - [tender-compare](https://github.com/sriram2932/tender-compare): a web app that compares priced BOQs across bidders in seconds, ranks them, and flags the rates that sit far from the median
+- [boq-compare](https://github.com/sriram2932/boq-compare): the same tender comparison as a command line tool, with like for like totals that leave out items not every bidder priced, so a bidder who left an item out does not look cheaper than they are. 35 tests passing.
 
 ### Planning and project control
 
