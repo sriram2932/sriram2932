@@ -27,6 +27,7 @@ Tools from my quantity surveying work, the part of construction where a wrong nu
 - [programme-delay-analyser](https://github.com/sriram2932/programme-delay-analyser): compares an updated programme against the baseline, finds the delay in days per activity and which critical activities drive it, checks progress against plan, and writes a short claim narrative
 - [risk-register](https://github.com/sriram2932/risk-register): a risk register CLI that scores risks on likelihood and impact, draws the 5 by 5 risk matrix, tracks residual risk after mitigation, and writes a Markdown report, with a sample register of 18 risks for a 4-storey block
 - [site-diary](https://github.com/sriram2932/site-diary): a daily site diary CLI that records weather, manpower by trade, progress, deliveries, visitors and issues, and writes a weekly report, with a sample fortnight of 10 days, 258 man-days and 9 issues for a 4-storey block
+- [concrete-cure-tracker](https://github.com/sriram2932/concrete-cure-tracker): a curing schedule calculator that works out when curing ends, when formwork and props can come off, and when the 28 day strength check falls due, from the pour date, element type, cement, curing method and temperature, with a register of 8 pours for a 4-storey block. 102 tests passing.
 
 ### Machine learning and Tamil AI
 
