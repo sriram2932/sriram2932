@@ -20,6 +20,7 @@ Tools from my quantity surveying work, the part of construction where a wrong nu
 - [boq-compare](https://github.com/sriram2932/boq-compare): the same tender comparison as a command line tool, with like for like totals that leave out items not every bidder priced, so a bidder who left an item out does not look cheaper than they are. 35 tests passing.
 - [variation-order-tracker](https://github.com/sriram2932/variation-order-tracker): a variation order register CLI that tracks cost and time impact against the contract sum, with approve and reject decisions, a revised contract sum and completion date, and a Markdown report, with a sample register of 14 variations for a 4-storey block. 54 tests passing.
 - [project-cashflow](https://github.com/sriram2932/project-cashflow): an S-curve cashflow forecaster from a BOQ and programme dates, with five spread shapes, retention and net cash, and a forecast against actuals comparison that reads how far ahead or behind the programme the work is, with a sample BOQ of 19 items for a 4-storey block at SGD 12,400,000. 85 tests passing.
+-  [quantity-takeoff](https://github.com/sriram2932/quantity-takeoff): a quantity takeoff calculator that measures a dimension sheet by shape, deducts openings, converts concrete to reinforcement weight and excavation to loose volume, adds wastage, rounds order quantities up to pack sizes, and prices the net quantities into a BOQ CSV, with a sample extract of 25 lines for a 4-storey block. 65 tests passing.
 
 ### Planning and project control
 
@@ -69,3 +70,4 @@ Python, Excel, Google Sheets, SQL, Git, Markdown, Cubicost TRB, CostX
 ## Find me
 
 - LinkedIn: https://www.linkedin.com/in/sriram-2932
+ [quantity-takeoff](https://github.com/sriram2932/quantity-takeoff): a quantity takeoff calculator that measures a dimension sheet by shape, deducts openings, converts concrete to reinforcement weight and excavation to loose volume, adds wastage, rounds order quantities up to pack sizes, and prices the net quantities into a BOQ CSV, with a sample extract of 25 lines for a 4-storey block. 
