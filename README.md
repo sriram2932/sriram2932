@@ -70,4 +70,3 @@ Python, Excel, Google Sheets, SQL, Git, Markdown, Cubicost TRB, CostX
 ## Find me
 
 - LinkedIn: https://www.linkedin.com/in/sriram-2932
- [quantity-takeoff](https://github.com/sriram2932/quantity-takeoff): a quantity takeoff calculator that measures a dimension sheet by shape, deducts openings, converts concrete to reinforcement weight and excavation to loose volume, adds wastage, rounds order quantities up to pack sizes, and prices the net quantities into a BOQ CSV, with a sample extract of 25 lines for a 4-storey block. 
