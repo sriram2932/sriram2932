@@ -21,6 +21,7 @@ Tools from my quantity surveying work, the part of construction where a wrong nu
 - [variation-order-tracker](https://github.com/sriram2932/variation-order-tracker): a variation order register CLI that tracks cost and time impact against the contract sum, with approve and reject decisions, a revised contract sum and completion date, and a Markdown report, with a sample register of 14 variations for a 4-storey block. 54 tests passing.
 - [project-cashflow](https://github.com/sriram2932/project-cashflow): an S-curve cashflow forecaster from a BOQ and programme dates, with five spread shapes, retention and net cash, and a forecast against actuals comparison that reads how far ahead or behind the programme the work is, with a sample BOQ of 19 items for a 4-storey block at SGD 12,400,000. 85 tests passing.
 -  [quantity-takeoff](https://github.com/sriram2932/quantity-takeoff): a quantity takeoff calculator that measures a dimension sheet by shape, deducts openings, converts concrete to reinforcement weight and excavation to loose volume, adds wastage, rounds order quantities up to pack sizes, and prices the net quantities into a BOQ CSV, with a sample extract of 25 lines for a 4-storey block. 65 tests passing.
+-  [excel-boq-automation](https://github.com/sriram2932/excel-boq-automation): turns a priced BOQ CSV into a formatted Excel workbook with live formulas (one sheet per trade, Cover and Summary, contingency and 9% GST inputs, unpriced items flagged), sample grand total SGD 3,986,757.52, 30 tests passing.
 
 ### Planning and project control
 
