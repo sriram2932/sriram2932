@@ -57,6 +57,12 @@ These five run without a paid API key, using a local stub for the demo and tests
 - [low-carbon-housing-coster](https://github.com/sriram2932/low-carbon-housing-coster): prices a small house two ways at once, cost in SGD and embodied carbon in kgCO2e, compares designs, and recommends the lowest carbon design under a budget. The low-carbon hybrid costs SGD 854 more than the conventional house and saves 13,620 kgCO2e.
 - [sustainable-materials-comparator](https://github.com/sriram2932/sustainable-materials-comparator): compares 34 building materials across 9 groups by cost in SGD and embodied carbon side by side, with Pareto sets, swap pricing in SGD per kgCO2e saved, and recommendations under cost, carbon and strength limits. The fly ash concrete swap from OPC is a win-win: SGD 7 cheaper and 100 kgCO2e saved per m3.
 
+### Job search tools
+
+Tools from applying for remote roles alongside National Service, built to check my own applications before I send them.
+
+- [resume-ats-checker](https://github.com/sriram2932/resume-ats-checker): compares a resume against a job advert and scores the match out of 100, with keyword coverage weighted by importance, aliases so BOQ counts as bill of quantities, missing terms listed first, plus sections, evidence and formatting checks, with sample adverts and fictional resumes. 58 tests passing.
+
 ## Background
 
 - **Work:** 2 years in construction quantity surveying: cost estimation, bills of quantities, tender documents, contracts
