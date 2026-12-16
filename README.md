@@ -62,6 +62,7 @@ These five run without a paid API key, using a local stub for the demo and tests
 Tools from applying for remote roles alongside National Service, built to check my own applications before I send them.
 
 - [resume-ats-checker](https://github.com/sriram2932/resume-ats-checker): compares a resume against a job advert and scores the match out of 100, with keyword coverage weighted by importance, aliases so BOQ counts as bill of quantities, missing terms listed first, plus sections, evidence and formatting checks, with sample adverts and fictional resumes. 58 tests passing.
+- [interview-prep-flashcards](https://github.com/sriram2932/interview-prep-flashcards): flashcards with spaced repetition for AI training interview prep, 36 sample cards across prompt writing, evaluation rubrics, annotation quality, Tamil and localisation, data and privacy and remote work, terminal study sessions with self grading, progress stats and weak card list, Anki export, 68 tests passing.
 
 ## Background
 
