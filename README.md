@@ -65,6 +65,12 @@ Tools from applying for remote roles alongside National Service, built to check 
 - [resume-ats-checker](https://github.com/sriram2932/resume-ats-checker): compares a resume against a job advert and scores the match out of 100, with keyword coverage weighted by importance, aliases so BOQ counts as bill of quantities, missing terms listed first, plus sections, evidence and formatting checks, with sample adverts and fictional resumes. 58 tests passing.
 - [interview-prep-flashcards](https://github.com/sriram2932/interview-prep-flashcards): flashcards with spaced repetition for AI training interview prep, 36 sample cards across prompt writing, evaluation rubrics, annotation quality, Tamil and localisation, data and privacy and remote work, terminal study sessions with self grading, progress stats and weak card list, Anki export, 68 tests passing.
 
+### Finance
+
+Learning models on sample or simulated data only. No live trading, no financial advice.
+
+- [financial-fraud-detection](https://github.com/sriram2932/financial-fraud-detection): screens company accounts for earnings manipulation with the Beneish M-Score, all eight indices explained in plain words, plus a peer anomaly check against the rest of the sample, with 12 made up companies, 4 flagged, 2 watch and 6 clear. 41 tests passing.
+
 ## Background
 
 - **Work:** 2 years in construction quantity surveying: cost estimation, bills of quantities, tender documents, contracts
