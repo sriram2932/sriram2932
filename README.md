@@ -70,6 +70,7 @@ Tools from applying for remote roles alongside National Service, built to check 
 Learning models on sample or simulated data only. No live trading, no financial advice.
 
 - [financial-fraud-detection](https://github.com/sriram2932/financial-fraud-detection): screens company accounts for earnings manipulation with the Beneish M-Score, all eight indices explained in plain words, plus a peer anomaly check against the rest of the sample, with 12 made up companies, 4 flagged, 2 watch and 6 clear. 41 tests passing.
+- [private-equity-waterfall](https://github.com/sriram2932/private-equity-waterfall): works a European private equity waterfall (return of capital, preferred return, GP catch-up and carried interest) with a sensitivity table and a clawback check, on sample data. 52 tests passing.
 
 ## Background
 
