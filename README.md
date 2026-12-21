@@ -72,6 +72,7 @@ Learning models on sample or simulated data only. No live trading, no financial 
 - [financial-fraud-detection](https://github.com/sriram2932/financial-fraud-detection): screens company accounts for earnings manipulation with the Beneish M-Score, all eight indices explained in plain words, plus a peer anomaly check against the rest of the sample, with 12 made up companies, 4 flagged, 2 watch and 6 clear. 41 tests passing.
 - [private-equity-waterfall](https://github.com/sriram2932/private-equity-waterfall): works a European private equity waterfall (return of capital, preferred return, GP catch-up and carried interest) with a sensitivity table and a clawback check, on sample data. 52 tests passing.
 - [merger-arbitrage-calculator](https://github.com/sriram2932/merger-arbitrage-calculator): prices takeover spreads for cash, stock and mixed offers, with annualised return, implied completion probability, break-even probability and expected value at your own estimate, plus sensitivity tables for delay and acquirer price moves, on 8 made up deals. 74 tests passing.
+- [order-book-simulator](https://github.com/sriram2932/order-book-simulator): a price time priority limit order book in pure Python, limit and market orders with IOC and FOK, depth, spread and slippage quotes, 52 tests passing.
 
 ## Background
 
