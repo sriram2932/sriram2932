@@ -74,6 +74,7 @@ Learning models on sample or simulated data only. No live trading, no financial 
 - [merger-arbitrage-calculator](https://github.com/sriram2932/merger-arbitrage-calculator): prices takeover spreads for cash, stock and mixed offers, with annualised return, implied completion probability, break-even probability and expected value at your own estimate, plus sensitivity tables for delay and acquirer price moves, on 8 made up deals. 74 tests passing.
 - [order-book-simulator](https://github.com/sriram2932/order-book-simulator): a price time priority limit order book in pure Python, limit and market orders with IOC and FOK, depth, spread and slippage quotes, 52 tests passing.
 - [bank-failure-prediction](https://github.com/sriram2932/bank-failure-prediction) - Estimates bank failure risk from capital, bad loans, liquidity and funding ratios. 1,500 made up sample banks, stratified train/validation/test split, cross-validation, logistic regression beat random forest and gradient boosting, test PR-AUC 0.857 with calibration checked. 43 tests.
+- [futures-curve-visualiser](https://github.com/sriram2932/futures-curve-visualiser) - Contango, backwardation, humps and seasonal troughs across six sample commodity curves: calendar spreads, roll yield, implied carry, ASCII and SVG charts, scenarios. 84 tests.
 
 ## Background
 
