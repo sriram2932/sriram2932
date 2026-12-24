@@ -42,6 +42,7 @@ Tools from my quantity surveying work, the part of construction where a wrong nu
 - [experiment-tracker](https://github.com/sriram2932/experiment-tracker): logs training runs to SQLite with hyperparameters, metrics and data version, then ranks them and picks the best, so I stop losing results in terminal scrollback
 - [data-drift-monitor](https://github.com/sriram2932/data-drift-monitor): checks new data against the training distribution and flags drift per feature with PSI, KS and Wasserstein, plus a baseline snapshot mode, so a model that is quietly going stale gets caught
 - [boq-etl-pipeline](https://github.com/sriram2932/boq-etl-pipeline): cleans messy BOQ spreadsheets (CSV and XLSX) into SQLite, with header detection, unit and trade normalisation, a quarantine table for rejected rows and a data quality report, so the models get clean data
+- [hand-gesture-recogniser](https://github.com/sriram2932/hand-gesture-recogniser): real-time hand gesture recognition from a webcam, MediaPipe landmarks with my own rule-based finger-pattern classifier for six gestures, label smoothing so the text does not flicker, and a no-camera synthetic demo. 66 tests passing.
 
 ### LLM engineering
 
