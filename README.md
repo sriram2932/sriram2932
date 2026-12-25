@@ -42,7 +42,7 @@ Tools from my quantity surveying work, the part of construction where a wrong nu
 - [experiment-tracker](https://github.com/sriram2932/experiment-tracker): logs training runs to SQLite with hyperparameters, metrics and data version, then ranks them and picks the best, so I stop losing results in terminal scrollback
 - [data-drift-monitor](https://github.com/sriram2932/data-drift-monitor): checks new data against the training distribution and flags drift per feature with PSI, KS and Wasserstein, plus a baseline snapshot mode, so a model that is quietly going stale gets caught
 - [boq-etl-pipeline](https://github.com/sriram2932/boq-etl-pipeline): cleans messy BOQ spreadsheets (CSV and XLSX) into SQLite, with header detection, unit and trade normalisation, a quarantine table for rejected rows and a data quality report, so the models get clean data
-- [hand-gesture-recogniser](https://github.com/sriram2932/hand-gesture-recogniser): real-time hand gesture recognition from a webcam, MediaPipe landmarks with my own rule-based finger-pattern classifier for six gestures, label smoothing so the text does not flicker, and a no-camera synthetic demo. 66 tests passing.
+- [hand-gesture-recogniser](https://github.com/sriram2932/hand-gesture-recogniser): real-time hand tracking from a webcam with MediaPipe landmarks with my own rule-based finger-pattern classification (peace sign, rock on, open palm, pointing, fist and call me), label smoothing so the text does not flicker, and a no-camera synthetic demo passing 12 of 12 cases. 66 tests passing.
 
 ### LLM engineering
 
@@ -77,6 +77,7 @@ Learning models on sample or simulated data only. No live trading, no financial 
 - [bank-failure-prediction](https://github.com/sriram2932/bank-failure-prediction) - Estimates bank failure risk from capital, bad loans, liquidity and funding ratios. 1,500 made up sample banks, stratified train/validation/test split, cross-validation, logistic regression beat random forest and gradient boosting, test PR-AUC 0.857 with calibration checked. 43 tests.
 - [futures-curve-visualiser](https://github.com/sriram2932/futures-curve-visualiser) - Contango, backwardation, humps and seasonal troughs across six sample commodity curves: calendar spreads, roll yield, implied carry, ASCII and SVG charts, scenarios. 84 tests.
 - [mbs-pricer](https://github.com/sriram2932/mbs-pricer) - Mortgage pass-through pricing with PSA prepayments: monthly cash flows, price and yield, weighted average life, duration, and negative convexity once prepayments react to rates (premium pool convexity +27 fixed, -132 responsive). 57 tests passing, sample pools only.
+- [gamma-exposure-dashboard](https://github.com/sriram2932/gamma-exposure-dashboard) - Dealer gamma exposure by strike from a made up options chain: call and put walls, gamma flip level, hedge flow and a standalone HTML dashboard (net GEX -$1.94bn per 1% move, short gamma, gamma flip 5,033.2, call wall 5,100, put wall 4,900). 54 tests passing, sample data only.
 
 ## Background
 
