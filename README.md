@@ -78,6 +78,7 @@ Learning models on sample or simulated data only. No live trading, no financial 
 - [futures-curve-visualiser](https://github.com/sriram2932/futures-curve-visualiser) - Contango, backwardation, humps and seasonal troughs across six sample commodity curves: calendar spreads, roll yield, implied carry, ASCII and SVG charts, scenarios. 84 tests.
 - [mbs-pricer](https://github.com/sriram2932/mbs-pricer) - Mortgage pass-through pricing with PSA prepayments: monthly cash flows, price and yield, weighted average life, duration, and negative convexity once prepayments react to rates (premium pool convexity +27 fixed, -132 responsive). 57 tests passing, sample pools only.
 - [gamma-exposure-dashboard](https://github.com/sriram2932/gamma-exposure-dashboard) - Dealer gamma exposure by strike from a made up options chain: call and put walls, gamma flip level, hedge flow and a standalone HTML dashboard (net GEX -$1.94bn per 1% move, short gamma, gamma flip 5,033.2, call wall 5,100, put wall 4,900). 54 tests passing, sample data only.
+- [cds-pricer](https://github.com/sriram2932/cds-pricer) - Credit default swap pricing from hazard rates: par spread, upfront for standard coupons, CS01, jump to default, implied hazard and a bootstrapped hazard curve. 61 tests passing.
 
 ## Background
 
