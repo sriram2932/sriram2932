@@ -32,6 +32,7 @@ Tools from my quantity surveying work, the part of construction where a wrong nu
 - [risk-register](https://github.com/sriram2932/risk-register): a risk register CLI that scores risks on likelihood and impact, draws the 5 by 5 risk matrix, tracks residual risk after mitigation, and writes a Markdown report, with a sample register of 18 risks for a 4-storey block
 - [site-diary](https://github.com/sriram2932/site-diary): a daily site diary CLI that records weather, manpower by trade, progress, deliveries, visitors and issues, and writes a weekly report, with a sample fortnight of 10 days, 258 man-days and 9 issues for a 4-storey block
 - [concrete-cure-tracker](https://github.com/sriram2932/concrete-cure-tracker): a curing schedule calculator that works out when curing ends, when formwork and props can come off, and when the 28 day strength check falls due, from the pour date, element type, cement, curing method and temperature, with a register of 8 pours for a 4-storey block. 102 tests passing.
+-   [permit-expiry-radar](https://github.com/sriram2932/permit-expiry-radar) - Expiry radar for work permits, safety certificates, licences and insurance. 90/60/30 day warning bands, renewal lead times with action-by dates, owner workload, renewal cost forecast and a calendar export. 52 tests.
 
 ### Machine learning and Tamil AI
 
