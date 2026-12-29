@@ -54,6 +54,7 @@ These five run without a paid API key, using a local stub for the demo and tests
 - [agent-with-guardrails](https://github.com/sriram2932/agent-with-guardrails): an agent with read-only SQL, doc search and a calculator, every call validated first, destructive actions blocked and logged
 - [text-to-sql-analyst](https://github.com/sriram2932/text-to-sql-analyst): ask in plain English about a sample BOQ database, it writes the SQL, retries on error, and returns the answer plus the query used
 - [llm-eval-harness](https://github.com/sriram2932/llm-eval-harness): test your AI like code, 40 test questions, LLM-as-judge scoring, rerun and compare after every prompt change
+- [prompt-rubric-scorer](https://github.com/sriram2932/prompt-rubric-scorer): score AI model responses against a written rubric (accuracy, completeness, tone, Tamil fluency) with weighted scores, a head to head on shared prompts, and rater agreement stats (exact agreement, bias, Cohen's kappa and quadratic weighted kappa). Sample: model-a 81.5 vs model-b 56.8, but model-b wins tone and Tamil fluency; tone is where raters agree least (weighted kappa 0.411 vs 0.894 for accuracy). 36 tests passing
 
 ### Sustainability
 
