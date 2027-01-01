@@ -25,6 +25,7 @@ Tools from my quantity surveying work, the part of construction where a wrong nu
 -   [progress-claim-tracker](https://github.com/sriram2932/progress-claim-tracker) - Monthly progress claim calculator: certified value, retention with a cap and release, advance recovery, variations, materials on site, deductions and GST, with paid, part paid and overdue tracking. 64 tests passing.
 - [claim-letter-generator](https://github.com/sriram2932/claim-letter-generator) - Drafts progress claim and variation order letters from CSV figures after checking the arithmetic: retention with cap, advance recovery, GST, amount payable in figures and words, approved, proposed and rejected variations and the revised contract sum. Errors block the letter. Sample claim SGD 1,877,252.50 payable. 47 tests passing.
 - [subcontractor-statement-reconciler](https://github.com/sriram2932/subcontractor-statement-reconciler) - Reconciles a subcontractor statement against certified records line by line and flags every difference with a likely reason. 61 tests passing.
+- [rate-library-search](https://github.com/sriram2932/rate-library-search) - Search a construction rate library by keyword, trade and unit, with synonyms, fuzzy matching and an explained score for every result, plus duplicate and stale-rate checks. Sample library of 66 made-up rates, 66 tests passing.
 
 ### Planning and project control
 
